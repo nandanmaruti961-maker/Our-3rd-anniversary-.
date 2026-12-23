@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffe8f1">
+<title>Maruti ♡ Vaishnavi | 3 Years</title>
+<style>
+:root{--pink:#f6a9c6;--rose:#c86c94;--deep:#86445f;--ink:#694457;--pale:#fff5f9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Georgia,serif;background:linear-gradient(180deg,#ffe8f1,#fff9fc 45%,#ffeaf3);overflow-x:hidden}
+button,a{font:inherit}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:35px 20px;position:relative;background:radial-gradient(ellipse,#fff 0%,#ffe4ef 60%,transparent 78%)}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#eea0bd;opacity:.35;font-size:clamp(100px,25vw,230px)}.hero:before{top:4%;left:2%;transform:rotate(-18deg)}.hero:after{right:2%;bottom:2%;transform:rotate(16deg)}
+.hero-inner{position:relative;z-index:1}.tiny{font:600 .7rem Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#bd7896}
+h1{font-size:clamp(3rem,12vw,6.5rem);line-height:1.02;font-weight:500;color:#a9567c;margin:20px 0 10px}h1 span{color:#ed9cbb}
+h2{font-size:clamp(1.8rem,6vw,2.7rem);font-weight:500;color:#a9567c;margin:8px 0 18px}.sub{font-size:1.15rem;font-style:italic;color:#a2768b;line-height:1.6}
+.number{font-size:clamp(4rem,15vw,7rem);line-height:1;color:#e58daf;margin:24px 0 0}.number small{display:block;font:600 .75rem Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#aa7690;margin-top:12px}
+.btn{display:inline-block;border:0;border-radius:30px;padding:13px 23px;color:white;background:linear-gradient(135deg,#f3a4c1,#d77ca1);box-shadow:0 8px 22px #d77ca144;text-decoration:none;cursor:pointer;margin:8px;transition:.2s}.btn:hover{transform:translateY(-2px)}
+main{max-width:820px;margin:auto;padding:10px 16px 55px}section{background:#ffffffd9;border:1px solid #f4c6d8;border-radius:26px;padding:clamp(24px,6vw,44px);margin:22px 0;box-shadow:0 12px 35px #a9587c16;text-align:center;scroll-margin-top:18px}
+p{font-size:1.07rem;line-height:1.85;margin:12px 0}.kicker{font:600 .68rem Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#c17b99}
+.gift{font-size:6rem;border:0;background:none;cursor:pointer;animation:bob 2s infinite}.gift:hover{transform:scale(1.08)}@keyframes bob{50%{translate:0 -9px}}
+.hidden{display:none;background:#fff0f6;padding:18px;border-radius:18px;margin-top:12px}.hidden.show{display:block}
+.cards{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:24px 0}.card{width:clamp(95px,26%,150px);min-height:115px;background:linear-gradient(145deg,#ffe5ef,#fff);border:1px solid #f3c4d6;border-radius:17px;padding:17px 9px;display:grid;align-content:center;gap:8px;box-shadow:0 7px 17px #a9587c13}.card b{font-size:2rem}
+.letter{text-align:left;background:#fff8fb;border:1px dashed #e3a4bd;border-radius:18px;padding:23px}
+.bouquet{font-size:clamp(3.5rem,13vw,6rem);margin:20px}.question{font-size:clamp(1.5rem,5vw,2.3rem);line-height:1.4}
+#reply{min-height:35px;color:#b15f83;font-size:1.1rem}
+footer{text-align:center;padding:20px 15px 45px;color:#ad7a93;line-height:1.8}
+.music{position:fixed;right:12px;bottom:12px;z-index:4;background:#fff9fc;color:#a9567c;border:1px solid #efbfd1;border-radius:30px;padding:11px 15px;box-shadow:0 5px 18px #a9587c22;cursor:pointer;font:600 .8rem Arial,sans-serif}
+.heart{position:fixed;bottom:-30px;z-index:10;pointer-events:none;color:#e58daf;animation:up 5s linear forwards}@keyframes up{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@media(max-width:420px){section{border-radius:21px}.card{font-size:.9rem}.music{bottom:9px;right:9px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="tiny">Ek chhoti si duniya, sirf tumhare liye</div>
+  <h1>Maruti <span>♡</span><br>Vaishnavi</h1>
+  <div class="sub">Our Little Universe</div>
+  <div class="number">3<small>Years Together</small></div>
+  <p class="sub">Teen saal ki feelings, yaadein<br>aur abhi bahut si memories baaki hain...</p>
+  <a class="btn" href="#surprise">Chalo, andar chalein ♡</a>
+ </div>
+</header>
+<main>
+<section id="surprise">
+ <div class="kicker">Tumhare liye ek surprise</div><h2>Ek chhota sa gift 🎁</h2>
+ <p>Is gift box ko touch karo. Iske andar tumhare liye ek chhota sa message hai.</p>
+ <button class="gift" id="gift">🎁</button>
+ <div class="hidden" id="giftText"><h2>Surprise! 💗</h2><p>Ye koi mehenga gift nahi hai. Bas ek chhoti si website hai jo maine sirf tumhare liye banayi hai. Iske har section mein meri taraf se thoda sa pyaar chhupa hai.</p><b>With love, Maruti ♡</b></div>
+</section>
+<section>
+ <div class="kicker">Humari kahani</div><h2>Ek feeling se hum tak 🥹</h2>
+ <p>Kabhi socha nahi tha ki ek din meri itni purani feelings ka itna khoobsurat jawab milega.</p>
+ <p>Ek waqt tha jab tumhe pasand karna bhi mere liye ek chhoti si secret happiness thi. Tumhe dekhna, tumse baat karne ke chhote-chhote mauke dhoondhna... ye sab mere liye bahut special tha.</p>
+ <p>Mujhe lagta tha shayad ye feelings sirf meri hain. Phir pata chala ki tumhare dil mein bhi mere liye ek jagah thi.</p>
+ <p>Aur aaj wahi kahani hum dono ki hai. ❤️</p>
+ <div class="cards"><div class="card"><b>🌷</b>Woh shuruaat</div><div class="card"><b>💗</b>Woh ehsaas</div><div class="card"><b>✨</b>Aaj hum</div></div>
+</section>
+<section>
+ <div class="kicker">The little things I notice</div><h2>Tumhari woh chhoti-chhoti baatein 👀</h2>
+ <p>Tumhara mujhe chup-chup kar dekhna...</p>
+ <p>Woh achanak se hone wala eye contact, aur phir nazrein chura lena. 🙈</p>
+ <p>Tumhari woh pyari si smile, tumhara mujhe tease karna, aur tumhari chhoti-chhoti gestures...</p>
+ <p>Shayad tumhare liye ye normal si baatein hon, lekin mere liye inki apni hi jagah hai.</p>
+ <p><i>Kabhi-kabhi bina kuch kahe bhi tum bahut kuch keh jaati ho.</i> ♡</p>
+ <div class="cards"><div class="card"><b>👀</b>Woh eye contact</div><div class="card"><b>🙈</b>Nazrein churana</div><div class="card"><b>😊</b>Woh smile</div></div>
+ <p><i>Some moments chhote hote hain, par yaad bahut lambe time tak rehte hain.</i></p>
+</section>
+<section>
+ <div class="kicker">Humari special memories</div><h2>Kuch moments jo yaad rahenge 💌</h2>
+ <div class="cards"><div class="card"><b>💬</b>Humari pehli baatein</div><div class="card"><b>🧿</b>Woh bracelet moment</div><div class="card"><b>⏳</b>Woh lambi conversation</div></div>
+ <p>Har moment perfect ho, zaroori nahi. Bas kuch moments apne hote hain, aur wohi sabse special ban jaate hain.</p>
+</section>
+<section>
+ <div class="kicker">Sirf tumhare liye</div><h2>Ek virtual bouquet 🌷</h2>
+ <div class="bouquet">🌷💐🌷</div>
+ <p>Kaash main tumhe duniya ke saare phool de pata. Filhaal ye chhota sa virtual bouquet accept kar lo.</p>
+ <button class="btn" id="flowers">Tumhare liye ♡</button><p id="flowerNote"></p>
+</section>
+<section>
+ <div class="kicker">Maruti ki taraf se</div><h2>Ek chhota sa letter 💗</h2>
+ <div class="letter">
+  <p>Hey Vaishnavi,</p>
+  <p>Pata nahi main apni feelings ko kitne achhe se words mein express kar paunga, par itna zaroor kehna chahta hoon ki tum mere liye bahut special ho.</p>
+  <p>Tumhare saath bitaye hue chhote-chhote moments bhi mere liye bahut precious hain. Tumhari ek chhoti si smile bhi mera poora din achha bana sakti hai.</p>
+  <p>In 3 saalon mein bahut kuch badla, lekin tumhare liye woh special feeling aaj bhi wahi hai.</p>
+  <p>Aaj bas ek hi excitement hai... tumse milna, tumhare saath waqt bitana aur is din ko humari ek aur favourite memory banana.</p>
+  <p>Thank you meri life ka itna khoobsurat part banne ke liye. I hope hum aage bhi ek-dusre ki smile ki wajah bante rahein.</p>
+  <p><b>Happy 3rd Anniversary, my favourite human. ♡</b></p>
+  <p style="text-align:right">With love,<br><b>Maruti ♡</b></p>
+ </div>
+</section>
+<section>
+ <div class="kicker">Ek chhota sa sawaal</div>
+ <div class="question">Kya hum aage bhi aise hi bahut saari khoobsurat memories banayenge? ♡</div>
+ <button class="btn" id="yes">Haan ji ♡</button><button class="btn" id="always">Hamesha 💗</button>
+ <p id="reply" aria-live="polite"></p>
+</section>
+<section>
+ <div class="kicker">Aur aakhir mein...</div><h2>Happy 3rd Anniversary! ❤️</h2>
+ <div class="number" style="font-size:3.8rem">Maruti <span style="color:#ed9cbb">♡</span> Vaishnavi</div>
+ <p>Teen saal beet gaye, par tumse milne ka excitement aaj bhi utna hi hai.</p>
+ <p><i>Ye kahani yahin khatam nahi hoti. Abhi toh bahut si memories banana baaki hai.</i></p>
+ <p style="font-size:2rem">♾️ 🌷 💗</p>
+</section>
+</main>
+<footer>Ye chhoti si website Maruti ne Vaishnavi ke liye banayi hai.<br>Made with lots of love ♡</footer>
+<button class="music" id="music">♫ Music note</button>
+<script>
+const gift=document.getElementById('gift'),giftText=document.getElementById('giftText');
+gift.addEventListener('click',()=>{giftText.classList.toggle('show');gift.textContent=giftText.classList.contains('show')?'💝':'🎁';hearts(10)});
+function hearts(n=6){for(let i=0;i<n;i++){let e=document.createElement('span');e.className='heart';e.textContent=['♡','♥','✿','✨'][Math.floor(Math.random()*4)];e.style.left=Math.random()*96+'vw';e.style.fontSize=16+Math.random()*20+'px';e.style.animationDuration=4+Math.random()*3+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),7500)}}
+document.getElementById('flowers').addEventListener('click',()=>{document.getElementById('flowerNote').textContent='Ye saare phool tumhare naam. 🌷';hearts(18)});
+function reply(){document.getElementById('reply').textContent='Yay! Toh phir aur bhi bahut saari memories banayenge. ♡';hearts(20)}
+document.getElementById('yes').addEventListener('click',reply);document.getElementById('always').addEventListener('click',reply);
+document.getElementById('music').addEventListener('click',()=>{alert('Music add karne ke liye Love Story ki audio file ko music ke roop mein separately add karna hoga. Browser bina audio file ke gaana play nahi kar sakta. 💗')});
+</script>
+</body>
+</html>
